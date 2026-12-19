@@ -1,0 +1,25 @@
+
+#include <iostream>
+using namespace std;
+
+class ATM
+{
+private:
+    int pin = 1234;
+
+public:
+    friend void show(ATM m);
+};
+
+void show(ATM a)
+{
+    cout << a.pin;
+}
+
+int main()
+{
+    ATM am;
+    show(am);
+
+    return 0;
+}
